@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storage</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    
+</head>
+<body>
+    <header><h1>TUTORIAL HTML/CSS: storage</h1></header>
+    <nav>
+        <ul>
+            <li><a href="bordes.html">BORDES</a></li>
+            <li><a href="sombras.html">SOMBRAS</a></li>
+            <li><a href="cajas.html">CAJAS </a></li>
+            <li><a href="imagenes_fondo.html">IMAGENES</a></li>
+            <li><a href="videos.html">VIDEOS</a></li>
+            <li><a href="transformacion.html">TRANSFORMACION</a></li>
+            <li><a href="formularios.html">FORMULARIOS</a></li>
+            <li><a href="iframe.html">IFRMAE</a></li>
+            <li><a href="transiciones.html">TRANSICIONES</a></li>
+            <li><a href="svg.html">SGV</a></li>
+            <li><a href="responsive.html">RESPONSIVE</a></li>
+            <li><a href="contenido_editable.html">CONTENIDO EDITABLE</a></li>
+            <li><a href="storage.html">STORAGE</a></li>
+        </ul>
+    </nav>
+    <section>
+        <article>
+            <h2>Tipos de datos guardados</h2>
+            <p>Como hemos visto con el ejemplo anterior, con HTML5 ya es posible guardar datos (locales) en el ordenador del usuario sin limitación de tiempo, sin que estos datos se borren en cada sesión, con una limitación de tamaño de hasta 5 Mb, sin tener que disponer de ningún servidor, ni base de datos y sin tener que utilizar cookies.
+            Existen dos tipos de almacenamiento (de corta y larga duración):</p>
+            <p>sessionStorage: Los datos guardados permanecen mientras el usuario tiene el navegador abierto. Al cerrar el navegador los datos se borran automáticamente.</p>
+            <p>localStorage: Los datos guardados permanecen siempre, incluso si se cierra el navegador y se apaga el ordenador.</p>
+            <p>Es importante señalar que la información guardada es accesible sólo desde el mismo navegador que ha guardado los datos. Es decir, el localStorage de Chrome es diferente al localStorage de Opera o de Firefox. Por lo que se si guardan unos determinados datos desde Chrome, al acceder a la misma página con -por ejemplo- Firefox únicamente se podrán leer los datos guardados desde Firefox, no los generados desde Chrome.</p>
+        </article>
+        <article>
+            <h2>Palabras importantes</h2>
+            <p>Aunque la utilización de localStorage es bastante sencilla hay que tener en cuenta que funciona bajo javaScript, por lo que el código correspondiente lo tendremos que colocar dentro del < head >, entre estas dos etiquetas:</p>
+            <p> "< scripts type="text/javascript">< /scripts>" </p>
+            <br>
+            <h3>Guardar un dato</h3>
+            <p>Para guardar un valor tenemos que proporcionar 3 datos:</p>
+            <ul>
+                <li>localStorage (si los datos serán permanentes) o sessionStorage (si los datos se borrarán cuando el usuario cierre el navegador).</li>
+                <li>Un nombre que le daremos a esa información (este valor sólo sirve para poder hacer referencia a ella).</li>
+                <li> La información a guardar (normalmente escrita entre comillas).</li>
+            </ul>
+            <br>
+            <p>Ejemplo: localStorage.nombre='Javier';</p>
+            <br>
+            <h3>Recuperar informacion</h3>
+            <p>Para leer o recuperar la información necesitamos también 3 datos:</p>
+            <ul>
+                <li>localStorage (si los datos eran permanentes) o sessionStorage (si los datos tenían sólo vigencia dentro de la presente sesión).</li>
+                <li>El nombre que le dimos a esa información cuando se guardó.</li>
+                <li>Una variable donde guardar dicha información (o en su defecto un alert que muestre en pantalla dicha información).</li>
+            </ul>
+            <br>
+            <p>Ejemplo: alert('La información recuperada ha sido '+ localStorage.nombre);</p>
+            <br>
+            <h3>Eliminar un dato</h3>
+            <p>Para eliminar únicamente un dato utilizamos la orden 'localStorage.removeItem()':</p>
+            <p>Ejemplo: localStorage.removeItem('nombre');</p>
+            <br>
+            <h3>Eliminar todos los datos existentes</h3>
+            <p>Con este código eliminamos todos los datos, tantos permanentes como los que tienen vigencia dentro de la presente sesión del navegador:</p>
+            <p>localStorage.clear();
+            sessionStorage.clear();</p>
+            <br>
+            <h3>Conocer cuantos datos hay guardados</h3>
+            <p>Ya, para rizar el rizo, podemos conocer cuántos elementos (permanentes o no) hay guardados utilizando el atributo '.length'.</p>
+            <p>Ejemplo: alert('Hay ' + localStorage.length + 'elementos guardados');</p>
+        </article>
+        <article>
+            <h2>Ejemplo</h2>
+            <script type="text/javascript">
+                if (localStorage.veces==undefined){
+                    localStorage.veces=1;
+                } else {
+                    localStorage.veces=Number(localStorage.veces)+1;
+                }
+                document.write("Visitas: "+localStorage.veces+" veces.");
+            </script>
+        </article>
+    </section>
+    <aside></aside>
+    <footer></footer>
+</body>
+</html>

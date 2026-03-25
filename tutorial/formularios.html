@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header><h1>TUTORIAL HTML/CSS: formularios</h1></header>
+    <nav>
+        <ul>
+            <li><a href="bordes.html">BORDES</a></li>
+            <li><a href="sombras.html">SOMBRAS</a></li>
+            <li><a href="cajas.html">CAJAS </a></li>
+            <li><a href="imagenes_fondo.html">IMAGENES</a></li>
+            <li><a href="videos.html">VIDEOS</a></li>
+            <li><a href="transformacion.html">TRANSFORMACION</a></li>
+            <li><a href="formularios.html">FORMULARIOS</a></li>
+            <li><a href="iframe.html">IFRMAE</a></li>
+            <li><a href="transiciones.html">TRANSICIONES</a></li>
+            <li><a href="svg.html">SGV</a></li>
+            <li><a href="responsive.html">RESPONSIVE</a></li>
+            <li><a href="contenido_editable.html">CONTENIDO EDITABLE</a></li>
+            <li><a href="storage.html">STORAGE</a></li>
+        </ul>
+    </nav>
+    <section>
+        <article>
+            <h2>Etiquetas para formularios</h2>
+            <p> todas las etiquetas que vamos a utilizar para el formulario tienen que estar ubicadas dentro de las etiquetas del formulario < form > y < /form >.
+            A continuacion las diferentes etiquetas (inputs) que componen los formularios:</p>
+            <br>
+            <h3>Text</h3>
+            <p>Con type decimos que tipo de dato queremos, size el tamaño del formulario y title un mensaje que aparece cuando el usario pone el mouse encimadel campo</p>
+            <form action="sombras.html" method="get">
+                nombre <input type="text" size="20" name="nombre" title="Escribe tu nombre" value="e">
+                <input type="submit" size="15" title="boton">
+            </form>
+            <p>type="text" size="20" title="Escribe tu nombre"</p>
+            <br>
+            <h3>Password</h3>
+            <p> enmascara con círculos de forma automática. El required final nos indica que este campo también es obligatorio.</p>
+            <input type="password" size="20" title="Escribe tu contraseña" required>
+            <p>input type="password" size="20" title="Escribe tu contraseña" required</p>
+            <br>
+            <h3>email</h3>
+            <p> 'email' la autovalidación de este dato incluirá la búsqueda de una @ y un mínimo formato apropiado. En este caso observamos el parámetro placeholder, que es el responsable de que inicialmente aparezca ya escrito en gris flojo (usuario@dominio.com). </p>
+            <input type="email" size="20" title="Escribe tu correo electrónico" placeholder="usuario@dominio.com"> required>
+            <p>input type="email" size="20" title="Escribe tu correo electrónico" placeholder="usuario@dominio.com"> required</p>
+            <br>
+            <h3>Fechas</h3>
+            <p>El valor 'date' dentro de type identifica que el valor a utilizar es una fecha y que por lo tanto aparecerá el acceso a un calendario, que se puede ubicar directamente en una fecha inicial utilizando el parámetro 'value'.</p>
+            <input type="date" value="2024-06-01" title="fecha en la que naciste">
+            <p>input type="date" value="2024-06-01" title="fecha en la que naciste"</p>
+            <br>
+            <h3>Range</h3>
+            <p>Al indicar en type el valor 'range' aparece una barra (slider) con la que el usuario puede introducir un valor numérico arrastrando la barra hasta el valor que corresponda.</p>
+            <input type="range" min="0" max="100" value="50" title="Selecciona un valor entre 0 y 100">
+            <p>input type="range" min="0" max="100" value="50" title="Selecciona un valor entre 0 y 100"</p>
+            <br>
+            <h3>Color</h3>
+            <p>Al indicar en type el valor 'color' aparece un selector de colores en el que se podrá escoger el color deseado de entre los que aparecen, o bien indicando el código RGB del color.</p>
+            <input type="color" value="#ff0000" title="Selecciona un color">
+            <p>input type="color" value="#ff0000" title="Selecciona un color"</p>
+            <br>
+            <h3>Number</h3>
+            <p>Con min y max se especifica el valor mínimo y máximo que serán tomados como válidos.
+                Para especificar un valor inicial utilizamos el parámetro value.
+                Con step podemos especificar el intervalo o 'de cuánto en cuánto' aumentarán o disminuirán los datos introducidos.</p>
+            <input type="number" min="0" max="100" value="50" step="1" title="Selecciona un valor entre 0 y 100">
+            <p>input type="number" min="0" max="100" value="50" step="1" title="Selecciona un valor entre 0 y 100"</p>
+        </article>
+        <article>
+            <h2>Otros tipos de inputs</h2>
+            <h3>Button</h3>
+            <p>Crea un botón 'vacío'. La acción que se ejecutará cuando el usuario haga clic en él. La acción a ejecutar se tendrá que añadir posteriormente con JavaScript indicando su nombre de id.</p>
+            <input type="button" value="Haz clic aquí" id="miBoton" title="Haz clic para ejecutar una acción">
+            <p>input type="button" value="Haz clic aquí" id="miBoton" title="Haz clic para ejecutar una acción"</p>
+            <br>
+            <h3>Checkbox</h3>
+            <p>Crea cuadros de selección en el que se puede seleccionar más de un valor. Como es posible marcar múltiples checkbox, cada uno tiene que tener un name diferente.</p>
+            <input type="checkbox" id="opcion1" name="opciones" value="opcion1">
+            <label for="opcion1">Opción 1</label>
+            <br>
+            <input type="checkbox" id="opcion2" name="opciones" value="opcion2">
+            <label for="opcion2">Opción 2</label>
+            <br>
+            <input type="checkbox" id="opcion3" name="opciones" value="opcion3">
+            <label for="opcion3">Opción 3</label>
+            <p>input type="checkbox" id="opcion3" name="opciones" value="opcion3"</p>
+            <br>
+            <h3>File</h3>
+            <p>Permite que el usuario pueda seleccionar un fichero de su disco duro. Además, es posible indicar un filtro para poder seleccionar únicamente un tipo de fichero determinado.</p>
+            <input type="file" id="archivo" name="archivo" title="Selecciona un archivo">
+            <p>input type="file" id="archivo" name="archivo" title="Selecciona un archivo"</p>
+        </article>
+    </section>
+    <aside></aside>
+    <footer></footer>
+</body>
+</html>

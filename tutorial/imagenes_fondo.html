@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagenes</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header><h1>TUTORIAL HTML/CSS: imagenes</h1></header>
+    <nav>
+        <ul>
+            <li><a href="bordes.html">BORDES</a></li>
+            <li><a href="sombras.html">SOMBRAS</a></li>
+            <li><a href="cajas.html">CAJAS </a></li>
+            <li><a href="imagenes_fondo.html">IMAGENES</a></li>
+            <li><a href="videos.html">VIDEOS</a></li>
+            <li><a href="transformacion.html">TRANSFORMACION</a></li>
+            <li><a href="formularios.html">FORMULARIOS</a></li>
+            <li><a href="iframe.html">IFRMAE</a></li>
+            <li><a href="transiciones.html">TRANSICIONES</a></li>
+            <li><a href="svg.html">SGV</a></li>
+            <li><a href="responsive.html">RESPONSIVE</a></li>
+            <li><a href="contenido_editable.html">CONTENIDO EDITABLE</a></li>
+            <li><a href="storage.html">STORAGE</a></li>
+        </ul>
+    </nav>
+    <section>
+        <article>
+            <h2>Color de fondo</h2>
+            <p>Para especificar un color de fondo, ya sea para todo el html, o sólo para un < div > o sección del html utilizamos la propiedad background-color: </p>
+            <div id="color_fondo"><p>Ejemplo de color de fondo</p></div>
+            <br>
+            <p>background-color:#E3D193;</p>
+        </article>
+        <article>
+            <h2>Color de fondo semi transparente</h2>
+            <p>Si deseamos especificar un color con un determinado índice de transparencia y queremos utilizar el código de color RGB, podemos usar la siguiente variante, en la que el 4º valor (0.4 en el ejemplo anterior) es la cantidad de transparencia (siendo 0 la transparencia total y 1 la opacidad total).</p>
+            <div id="cambio_color"><p>Ejemplo de cambio de color</p></div>
+            <br>
+            <p>background-color:rgba(255,255,0,0.4);</p>
+        </article>
+        <article>
+            <h2>Imagen de fondo</h2>
+            <p>Si además queremos añadir una imagen de fondo (para todo el <body>, o únicamente como fondo de un <div>), usaremos la propiedad: background-url</p>
+            <div id="imagen_fondo" ></div>
+            <br>
+            <p>background:url('../imagenes/imagen.png');</p>
+        </article>
+        <article>
+            <h2>Superposicion de imagenes como fondo</h2>
+            <p>Como novedad, en HTML5, ahora tenemos la posibilidad de construir un fondo de pantalla o de un < div > superponiendo diferentes imágenes individuales (como si fueran capas en Photoshop).</p>
+            <div id="imagen_imagen"></div>
+            <br>
+            <p>background:url('../imagenes/imagen.png'), url('../imagenes/imagen2.png);</p>
+        </article>
+        <article>
+            <h2>Extras</h2>
+            <h3>Imagen fija</h3>
+            <p>Tener una imagen de fondo fija, que no se moverá con el contenido de la imagen, como es el caso del logo de CSS3 semitransparente de este html (que está ubicado siempre en el centro de la página).</p>
+            <div id="imagen_estatica"></div>
+            <br>
+            <p>background-attachment:fixed;</p>
+        </article>
+    </section>
+    <aside></aside>
+    <footer></footer>
+</body>
+</html>

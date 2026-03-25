@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header><h1>TUTORIAL HTML/CSS: imagenes</h1></header>
+    <nav>
+        <ul>
+            <li><a href="bordes.html">BORDES</a></li>
+            <li><a href="sombras.html">SOMBRAS</a></li>
+            <li><a href="cajas.html">CAJAS </a></li>
+            <li><a href="imagenes_fondo.html">IMAGENES</a></li>
+            <li><a href="videos.html">VIDEOS</a></li>
+            <li><a href="transformacion.html">TRANSFORMACION</a></li>
+            <li><a href="formularios.html">FORMULARIOS</a></li>
+            <li><a href="iframe.html">IFRMAE</a></li>
+            <li><a href="transiciones.html">TRANSICIONES</a></li>
+            <li><a href="svg.html">SGV</a></li>
+            <li><a href="responsive.html">RESPONSIVE</a></li>
+            <li><a href="contenido_editable.html">CONTENIDO EDITABLE</a></li>
+            <li><a href="storage.html">STORAGE</a></li>
+        </ul>
+    </nav>
+    <section>
+        <article>
+            <h2>SVG</h2>
+            <p>Con el elemento SVG (Scalable Vector Graphics) podemos crear imágenes vectoriales redimensionables de manera dinámica o interactiva utilizando diferentes atributos. Al convertirse en 2001 en una recomendación del W3C ya es aceptado en la mayoría de navegadores (Firefox desde la versión 1.5, Opera desde su versión 8, Chrome y Safari de manera conjunta, y también increiblemente Internet Explorer, desde su versión 9).</p>
+            <p>Estos atributos son rect (para crear rectángulos), circle (que no hace falta traducir), line, ellipse, polygon, polyline (multi-lineas) y text.
+            Antes de tratarlos un poco más extensamente, vamos a presentar algunos ejemplos rápidos y socorridos, ... como no ... con banderas de algunos países, ya que la mayoría son fáciles de dibujar.</p>
+            <h3>Ejemplos de SVG</h3>
+            <svg width="150" height="90" xmlns="http://www.w3.org/2000/svg">
+            <rect width="150" height="90"  fill="yellow" stroke="yellow" stroke-width="1"/>
+            <rect x="0" y="30" width="150" height="30" fill="blue"/>
+            <rect x="0" y="60" width="150" height="30" fill="red"/>
+            </svg>
+            <p>
+                <br>< svg width="150" height="90" xmlns="http://www.w3.org/2000/svg">
+                <br>< rect width="150" height="90"  fill="yellow" stroke="yellow" stroke-width="1"/>
+                <br>< rect x="0" y="30" width="150" height="30" fill="blue"/>
+                <br>< rect x="0" y="60" width="150" height="30" fill="red"/>
+                <br>< /svg> 
+            </p>
+        </article>
+        <article>
+            <h2>Etiqueta SVG</h2>
+            <h3>svg</h3>
+            <p>Lo primero y obligatorio es agrupar todos los atributos dentro de un < svg>.
+            Cabe decir que en los casos de Catalunya y Noruega (de los ejemplos superiores) los 'rect' utilizados no se han encerrado en un < svg> para no romper la maquetación que iguala a todas las banderas, pero para que su código sea correcto debe estar contenido entre un < svg> y un < /svg>. </p>
+            <p>< svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">< /svg></p>
+            <br>
+            <h3>rect</h3>
+            <p>Para la creación de rectángulos y cuadrados tenemos el atributo rect, que tiene las siguientes propiedades (las que no se utilicen se pueden omitir):</p>
+            <uL>
+                <li>x: coordenada horizontal del rectángulo</li>
+                <li>y: coordenada vertical del rectángulo</li>
+                <li>width: ancho del rectángulo</li>
+                <li>height: alto del rectángulo</li>
+                <li>fill: color de relleno del rectángulo</li>
+                <li>stroke: color del borde del rectángulo</li>
+                <li>stroke-width: grosor del borde del rectángulo</li>
+                <li>opacity: transparencia del rectángulos</li>
+            </uL>
+            <br>
+            <svg width="150" height="90" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0" y="0" rx="12" ry="12" width="60" height="60" fill="gold" stroke="green" stroke-width="1" opacity="0.8"/>
+            </svg>
+            <br>
+            <p>< rect x="0" y="0" rx="12" ry="12" width="60" height="60" fill="gold" stroke="green" stroke-width="1" opacity="0.8"/></p>
+            <br>
+            <h3>Circle</h3>
+            <p>Para la creación de círculos (no elipses, para los que existe un atributo propio):</p>
+            <uL>
+                <li>cx: coordenada horizontal del centro del círculo</li>
+                <li>cy: coordenada vertical del centro del círculo</li>
+                <li>r: radio del círculo</li>
+                <li>fill: color de relleno del círculo</li>
+                <li>stroke: color del borde del círculo</li>
+                <li>stroke-width: grosor del borde del círculo</li>
+                <li>opacity: transparencia del círculo</li>
+            </uL>
+            <svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="45" fill="olive" stroke="black" stroke-width="1" opacity="0.9"/>
+            </svg>
+            <br>
+            <p>< circle cx="100" cy="100" r="45" fill="olive" stroke="black" stroke-width="1" opacity="0.9"/></p>
+            <br>
+            <h3>Elipse</h3>
+            <p>Para la creación de elipses tenemos el atributo ellipse, que tiene las siguientes propiedades</p>
+            <uL>
+                <li>cx: coordenada horizontal del centro de la elipse</li>
+                <li>cy: coordenada vertical del centro de la elipse</li>
+                <li>rx: radio horizontal de la elipse</li>
+                <li>ry: radio vertical de la elipse</li>
+                <li>fill: color de relleno de la elipse</li>
+                <li>stroke: color del borde de la elipse</li>
+                <li>stroke-width: grosor del borde de la elipse</li>
+                <li>opacity: transparencia de la elipse</li> 
+            </uL>
+            <svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="100" cy="100" rx="50" ry="25" fill="purple" stroke="black" stroke-width="1"/>
+            </svg>
+            <p>< ellipse cx="100" cy="100" rx="50" ry="25" fill="purple" stroke="black" stroke-width="1"/></p>
+            <br>
+            <h3>Line</h3>
+            <p>Para la creación de líneas tenemos el atributo line, que tiene las siguientes propiedades:</p>
+            <uL>
+                <li>x1: coordenada horizontal del punto de inicio de la línea</li>
+                <li>y1: coordenada vertical del punto de inicio de la línea</li>
+                <li>x2: coordenada horizontal del punto final de la línea</li>
+                <li>y2: coordenada vertical del punto final de la línea</li>
+                <li>stroke: color de la línea</li>
+                <li>stroke-width: grosor de la línea</li>
+                <li>stroke-dasharray: tipo de línea (sólida, discontinua, etc.)</li>
+                <li>opacity: transparencia de la línea</li> 
+            </uL>
+            <svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+                <line x1="0" y1="0" x2="100" y2="40" stroke="fuchsia" stroke-width="4" stroke-dasharray="18,7,9,20"/>
+            </svg>
+            <p>< line x1="0" y1="0" x2="260" y2="40" stroke="fuchsia" stroke-width="4" stroke-dasharray="18,7,9,20"/></p>
+            <br>
+            <h3>Polyline</h3>
+            <p>Con más potencia que line, con polyline es posible crear múltiples líneas que normalmente forman figuras con una forma abierta.</p>
+            <uL>
+                <li>points: coordenadas de los puntos que forman la figura, separadas por espacios o comas</li>
+                <li>fill: color de relleno de la figura</li>
+                <li>stroke: color del borde de la figura</li>
+                <li>stroke-width: grosor del borde de la figura</li>
+            </uL>
+            <svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="0,90, 10,90, 10,40, 40,10, 50,20, 50,10, 60,10, 60,30, 70,40, 70,90, 80,90" fill="none" stroke="black" stroke-width="3"/>
+            </svg>
+            <p>< polyline points="0,90, 10,90, 10,40, 40,10, 50,20, 50,10, 60,10, 60,30, 70,40, 70,90, 80,90" fill="none" stroke="black" stroke-width="3"/></p>
+            <br>
+            <h3>Polygon</h3>
+            <p>Con polyline es posible crear múltiples líneas que normalmente forman figuras con una forma cerrada, es decir, polígonos.</p>
+            <uL>
+                <li>points: coordenadas de los puntos que forman la figura, separadas por espacios o comas</li>
+                <li>fill: color de relleno de la figura</li>
+                <li>stroke: color del borde de la figura</li>
+                <li>stroke-width: grosor del borde de la figura</li>
+            </uL>
+            <svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="50,0, 82,100, 0,37, 100,37, 20,100, 50,0" fill="gold" stroke="black" stroke-width="3"/>
+                <polygon points="50,0, 62,37, 100,37, 70,61, 82,100,  50,75,  20,100,  31,61, 0,37,  39,37,  50,0" fill="gold" stroke="black" stroke-width="3"/>
+            </svg>
+            <p>< polygon points="50,0, 82,100, 0,37, 100,37, 20,100, 50,0" fill="gold" stroke="black" stroke-width="3"/>
+            < polygon points="50,0, 62,37, 100,37, 70,61, 82,100,  50,75,  20,100,  31,61, 0,37,  39,37,  50,0" fill="gold" stroke="black" stroke-width="3"/></p>
+            <br>
+            <h3>Text</h3>
+            <p>Con el atributo text es posible escribir texto dentro de un SVG, con las siguientes propiedades:</p>
+            <uL>
+                <li>x: coordenada horizontal del punto de inicio del texto</li>
+                <li>y: coordenada vertical del punto de inicio del texto</li>
+                <li>dx: Coordenada horizontal de inicio tomando como punto de partidas el valor x.</li>
+                <li>dy: Coordenada vertical de inicio tomando como punto de partidas el valor y.</li>
+                <li>fill: color del texto</li>
+                <li>font-family: tipo de letra del texto</li>
+                <li>font-size: tamaño de la letra del texto</li>
+                <li>font-weight: grosor de la letra del texto</li>
+                <li>stroke: Color de las líneas (si no se desean líneas, se indica -none-)</li>
+                <li>stroke-width: Grosor de las líneas que dibujan el texto.</li>
+                <li>rotate: Grados de rotación del texto (pudiendo especificar la rotación de cada una de las letras).</li>
+            </uL>
+            <svg>
+                <text x="50" y="55" rotate="17 0 -9 11 10 -3" fill="red" stroke="black" stroke-width="2">
+                    Javier
+                </text>
+            </svg>
+        </article>
+    </section>
+    <aside></aside>
+    <footer></footer>
+</body>
+</html>

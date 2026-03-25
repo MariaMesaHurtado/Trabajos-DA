@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bordes </title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header>
+        <h1>TUTORIAL HTML/CSS: bordes y redodeo</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="bordes.html">BORDES</a></li>
+            <li><a href="sombras.html">SOMBRAS</a></li>
+            <li><a href="cajas.html">CAJAS </a></li>
+            <li><a href="imagenes_fondo.html">IMAGENES</a></li>
+            <li><a href="videos.html">VIDEOS</a></li>
+            <li><a href="transformacion.html">TRANSFORMACION</a></li>
+            <li><a href="formularios.html">FORMULARIOS</a></li>
+            <li><a href="iframe.html">IFRMAE</a></li>
+            <li><a href="transiciones.html">TRANSICIONES</a></li>
+            <li><a href="svg.html">SGV</a></li>
+            <li><a href="responsive.html">RESPONSIVE</a></li>
+            <li><a href="contenido_editable.html">CONTENIDO EDITABLE</a></li>
+            <li><a href="storage.html">STORAGE</a></li>
+        </ul>
+    </nav>
+    <section>
+        <h2>Lineas separadas horizontales</h2>
+        <article>
+            <p>Para crear una línea horizontal la forma fácil y rápida es utilizar la etiqueta <hr id="ejemplo_horizontal"> que no se cierra y que crea una línea horizontal simple.</p>
+            <p>
+                <br>border-width: 8px;
+                <br>border-style: groove;
+                <br>border-color: rgb(149, 204, 204);>>
+            </p>
+        </article>
+        <h2>Lineas separadas verticales</h2>
+        <article>
+            <p>Para crear líneas verticales tenemos que definir uno de los 4 bordes que tiene una caja (< div >), utilizando una (o varias) de estas</p>
+            <div id="ejemplo_vertical"><p>Ejemplo de caja vertical</p> </div>
+            <p>
+                <br>width: 200px;
+                <br>height: 200px;
+                <br>border-top: 1px solid red;
+                <br>border-bottom: 2px dotted green;
+                <br>border-right: 1px dashed #3C5391;
+                <br>border-left: 1px inset orange;
+            </p>
+        </article>
+        <h2>Bordes simples</h2>
+        <article>
+            <p>Para poder indicar un borde determinado con un color y un grosor concreto para un <div>, dentro del código CSS, utilizamos la propiedad 'border'</p>
+            <div id="borde_redondo"><p>Ejemplo de bordes redondeados</p></div>
+            <p>
+                <br>width: 200px;
+                <br>height: 200px;
+                <br>border: 3px solid brown;
+                <br>border-radius: 22px;
+                <br>padding-left: 15px;
+                <br>padding-top: 15px;
+            </p>
+        </article>
+        <h2>Bordes diferentes</h2>
+        <article>
+            <p>Si queremos indicar diferentes valores para cada una de las esquinas, tendríamos que especificar los 4 valores en el siguiente orden:
+                <br>border-radius: 10px 10px 30px 22px;
+            </p>
+            <br>
+            <div id="borde_diferente"> <p>Ejemplo de borde diferente bladlkdked lllllllllladm mdkeodjoiejfoejofjoweijojfojwofjeojfojewnjdnknvknskvn</p></div>
+        </article>
+    </section>
+    <footer></footer>
+</body>
+</html>

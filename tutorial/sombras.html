@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sombras</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <p>BUSCAR ALGO LLAMADO FAVICON.CC</p>
+    <header><h1>TUTORIAL HTML/CSS: sombras</h1></header>
+    <nav>
+        <ul>
+            <li><a href="bordes.html">BORDES</a></li>
+            <li><a href="sombras.html">SOMBRAS</a></li>
+            <li><a href="cajas.html">CAJAS </a></li>
+            <li><a href="imagenes_fondo.html">IMAGENES</a></li>
+            <li><a href="videos.html">VIDEOS</a></li>
+            <li><a href="transformacion.html">TRANSFORMACION</a></li>
+            <li><a href="formularios.html">FORMULARIOS</a></li>
+            <li><a href="iframe.html">IFRMAE</a></li>
+            <li><a href="transiciones.html">TRANSICIONES</a></li>
+            <li><a href="svg.html">SGV</a></li>
+            <li><a href="responsive.html">RESPONSIVE</a></li>
+            <li><a href="contenido_editable.html">CONTENIDO EDITABLE</a></li>
+            <li><a href="storage.html">STORAGE</a></li>
+        </ul>
+    </nav>
+    <section>
+        <h2>Sombras de div cajas</h2>
+        <article>
+            <h3>Sombra normal</h3>
+            <p>Con HTML5 podemos crear de una manera sencilla tanto sombras para zonas del HTML (< div>, < article>, 
+            < footer>, < header>...), como para textos.</p>
+            <div id="shadow">
+                <p>Ejemplo sombra normal</p>
+            </div>
+            <br>
+            <p>box-shadow: 6px 20px 10px inset #012E40</p>
+            <br>
+            <h3>Sombras internas</h3>
+            <p>Para crear sombras internas únicamente tenemos que añadir el valor inset al final de 'box-shadow':</p>
+            <div id="interna">Ejemplo sombra interna</div>
+            <br>
+            <p>box-shadow: 6px 20px 10px #012E40</p>
+            <br>
+        </article>
+        <h2>Creacion de halos/resplandor</h2>
+        <article>
+            <p>Para crear un halo o resplandor que rodee una caja o el <div> que corresponda indicamos '0px' en los dos primeros 
+                valores y especificamos el color del resplandor.</p>
+                <br>
+                <br>
+                <div id="halo"><p>Ejemplo de halo </p></div>
+                <br>
+                <p>box-shadow: 0px 0px 30px #012E40;</p>
+        </article>
+        <h2>Sombras para textos</h2>
+        <article>
+            <p>En el caso de las sombras en textos utilizamos la etiqueta 'text-shadow', que funciona exactamente igual que 'box-shadow':</p>
+            <p id="texto_sombra">Ejemplo de sombra en texto</p>
+        </article>
+        <h2>Multiples sombras en el mismo elemento</h2>
+        <article>
+            <p>Para aplicar más de una sombra a un mismo elemento debemos añadir los diferentes parámetros de cada una de las sombras separadas por comas:</p>
+            <br>
+            <div id="varias_sombras"><p>Ejemplo de sombras en el mismo elemento</p></div>
+        </article>
+    </section>
+    <aside></aside>
+    <footer></footer>
+</body>
+</html>

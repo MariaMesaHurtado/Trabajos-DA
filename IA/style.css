@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a0b2e;
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 1000px;
+    height: calc(100% - 80px);
+    background-color: #2d1b4e;
+    border-radius: 10px;
+    z-index: -1;
+}
+
+h2 {
+    background-color: #3d2b5e;
+    text-align: center;
+    padding: 30px;
+    font-size: 48px;
+    margin: 0 auto 40px;
+    max-width: 900px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+nav {
+    max-width: 900px;
+    margin: 0 auto 50px;
+    padding: 20px;
+}
+
+nav ol {
+    list-style: none;
+    padding-left: 30px;
+}
+
+nav ol li {
+    margin: 15px 0;
+    position: relative;
+    padding-left: 25px;
+}
+
+nav ol li::before {
+    content: "★";
+    position: absolute;
+    left: 0;
+    color: #ffeb3b;
+    font-size: 18px;
+}
+
+nav a {
+    color: #87ceeb;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #00ff00;
+    text-decoration: underline;
+}
+
+section {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+article {
+    margin: 40px 0;
+    padding: 30px;
+    border-left: 4px solid #00ff00;
+    border-right: 4px solid #00ff00;
+}
+
+article h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #87ceeb;
+}
+
+.article-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.article-content p {
+    flex: 1;
+    line-height: 1.8;
+    font-size: 16px;
+    text-align: justify;
+}
+
+.article-content img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid #00ff00;
+    flex-shrink: 0;
+}
+
+footer {
+    background-color: #ff1493;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: 60px;
+    font-size: 12px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 60px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .article-content {
+        flex-direction: column;
+    }
+    
+    .article-content img {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    
+    h2 {
+        font-size: 32px;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posicion</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header><h1>TUTORIAL HTML/CSS: posicion</h1></header>
+    <nav>
+        <ul>
+            <li><a href="bordes.html">BORDES</a></li>
+            <li><a href="sombras.html">SOMBRAS</a></li>
+            <li><a href="cajas.html">CAJAS </a></li>
+            <li><a href="imagenes_fondo.html">IMAGENES</a></li>
+            <li><a href="videos.html">VIDEOS</a></li>
+            <li><a href="transformacion.html">TRANSFORMACION</a></li>
+            <li><a href="formularios.html">FORMULARIOS</a></li>
+            <li><a href="iframe.html">IFRMAE</a></li>
+            <li><a href="transiciones.html">TRANSICIONES</a></li>
+            <li><a href="svg.html">SGV</a></li>
+            <li><a href="responsive.html">RESPONSIVE</a></li>
+            <li><a href="contenido_editable.html">CONTENIDO EDITABLE</a></li>
+            <li><a href="storage.html">STORAGE</a></li>
+        </ul>
+    </nav>
+    <section>
+        <article>
+            <h2>Transform</h2>
+            <p>Con HTML5 y CSS3 podemos utilizar la propiedad 'transform' para modificar características de un < div > como la posición (position), la rotación (rotation), la escala (scale) o el -menos utilizado- el sesgo (skew).</p>
+        </article>
+        <article>
+            <h2>Desplazamiento(translate)</h2>
+            <p>El movimiento se basa en la suma o resta de píxeles en su posición horizontal y vertical respecto a la posición en la que se encuentra el objeto en este momento.
+            <br>Con números positivos se desplaza el objeto hacia la derecha y hacia abajo y con números negativos se desplaza hacia arriba y hacia la izquierda.</p>
+            <div id="desplazar"><img src="imagenesss/raritA.jpg" width="100" height="100"></div>
+            <br>
+            <p>transform: translate(50px, 50px);</p>
+        </article>
+        <article>
+            <h2>Rotación (rotate)</h2>
+            <p>La rotación se basa en los grados de rotación (de 0º a 360º). El eje de rotación siempre está situado en el centro del < div > y los grados se especifican añadiendo 'deg' después del valor (por ejemplo: 90deg).</p>
+            <p>Si se indican valores positivos en los grados de rotación, el objeto rota hacia la derecha. Con los grados especificados en números negativos, el objeto rota hacia la izquierda. </p>
+            <div class="image-container"><img src="imagenesss/raritA.jpg" width="100" height="100" id="rotar"></div>
+            <br>
+            <br>
+            <p>Lo organice para que se vea mejor ^^</p>
+            <p>transform: rotate(45deg);</p>
+        </article>
+        <article>
+            <h2>Escala (scale)</h2>
+            <p>La escala de un objeto se basa en una escala horizontal, seguida de la vertical, siendo 1 la escala original (correspondiente al tamaño original).
+            Para obtener un porcentaje se puede multiplicar el valor indicado por 100, así un valor de '2' (2x100=200) representaría un 200%, osea el doble de tamaño.</p>
+            <div><img src="imagenesss/raritA.jpg"  id="escalar"></div>
+            <br>
+            <p>transform:scale(2,1.75);</p>
+        </article>
+        <article>
+            <h2>Sesgo (skew)</h2>
+            <p>Para definir el sesgo se indica primero el sesgo horizontal y posteriormente el vertical.
+            <br>Se pueden utilizar valores o positivos según se requiera para la deformación.</p>
+            <div class="image-container" ><img src="imagenesss/raritA.jpg" width="100" height="100" id="sesgo"></div>
+            <br>
+            <p>transform: skew(30deg, 20deg);</p>
+        </article>
+        <article>
+            <h2>Transformaciones múltiples</h2>
+            <p>Se pueden indican tantas transformaciones como se deseen de manera simultáneamente separando cada una de ellas por un espacio.</p>
+            <br>
+            <div class="image-container"><img src="imagenesss/raritA.jpg" width="100" height="100" id="varias_transformaciones"></div>
+            <br>
+            <p>transform: translate(50px, 50px) rotate(45deg) scale(2,1.75) skew(30deg, 20deg);</p>
+        </article>
+    </section>
+    <aside></aside>
+    <footer></footer>
+</body>
+</html>

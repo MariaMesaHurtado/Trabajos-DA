@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transiciones</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header><h1>TUTORIAL HTML/CSS: formularios</h1></header>
+    <nav>
+        <ul>
+            <li><a href="bordes.html">BORDES</a></li>
+            <li><a href="sombras.html">SOMBRAS</a></li>
+            <li><a href="cajas.html">CAJAS </a></li>
+            <li><a href="imagenes_fondo.html">IMAGENES</a></li>
+            <li><a href="videos.html">VIDEOS</a></li>
+            <li><a href="transformacion.html">TRANSFORMACION</a></li>
+            <li><a href="formularios.html">FORMULARIOS</a></li>
+            <li><a href="iframe.html">IFRMAE</a></li>
+            <li><a href="transiciones.html">TRANSICIONES</a></li>
+            <li><a href="svg.html">SGV</a></li>
+            <li><a href="responsive.html">RESPONSIVE</a></li>
+            <li><a href="contenido_editable.html">CONTENIDO EDITABLE</a></li>
+            <li><a href="storage.html">STORAGE</a></li>
+        </ul>
+    </nav>
+    <section>
+        <article>
+            <h2>Transiciones</h2>
+            <p>Las transiciones (transition) funcionan como pequeñas animaciones que siguen las mismas características que la etiqueta 'transform' (cambio de posición, tamaño, rotación...) aunque con la capacidad de poder especificar una duración para que se produzca dicha transformación y así poder utilizarla como una animación sencilla.</p>
+            <p>A este <div> le vamos a aplicar varias transiciones (de posición, tamaño y rotación) y para que podamos activar cada una de ellas en el momento que queramos deberás pasar el cursor por encima de cada ejemplo.</p>
+        </article>
+        <article>
+            <h2>Transicion con unica propiedad</h2>
+            <div id="transicion"><img src="imagenesss/raritA.jpg" width="100" height="100" ></div>
+            <p>
+                <br>transition:left 2.5s ease-in-out;
+                <br>position:relative;
+                <br>left:400px;
+            </p>
+        </article>
+        <article>
+            <h2>Transicion con varias propiedades</h2>
+            <p>Para especificar el cambio de varias propiedades con diferentes tiempos para para cada una de ellas, únicamente tenemos que separar las diferentes propiedades con ",".</p>
+            <div id="transicion_2"><img src="imagenesss/raritA.jpg" width="100" height="100" ></div>
+        </article>
+        <article>
+            <h2>Palabras importantes</h2>
+            <p>Aunque no es obligatorio, tenemos la posibilidad de especificar el tipo de movimiento y si debe existir algún retardo para que empiece la animación.</p>
+            <br>
+            <h3>Propiedades para modificar</h3>
+            <ul>
+                <li>all (selecciona todas)</li>
+                <li>background-color</li>
+                <li>border</li>
+                <li>border-radius</li>
+                <li>color</li>
+                <li>top</li>
+                <li>bottom</li>
+                <li>left</li>
+                <li>right</li>
+                <li>box-shadow</li>
+                <li>width</li>
+                <li>height</li>
+            </ul>
+            <br>
+            <h3>Tipos de animación</h3>
+            <p>
+                <br>linear: La velocidad de la animación es uniforme en todo el recorrido.
+                <br>ease: La velocidad se acelera al inicio, luego se retarda un poco y se acelera al final de nuevo.
+                <br>ease-in: La animación empieza lentamente y va aumentando progresivamente.
+                <br>ease-out: La animación empieza muy rápida y va descendiendo progresivamente.
+                <br>ease-in-out: La animación empieza y acaba lentamente, y es en la parte central del recorrido donde la velocidad es más rápida.
+            </p>
+        </article>
+    </section>
+    <aside></aside>
+    <footer></footer>
+</body>
+</html>
